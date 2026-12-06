@@ -25,7 +25,7 @@ HEADERS = {
 
 
 def format_xmltv_dt(dt: datetime) -> str:
-    return dt.strftime("%Y%m%d%H%M%S %z")
+    return dt.strftime("%Y%m%d%H%M%S")
 
 
 def parse_program_dt(
