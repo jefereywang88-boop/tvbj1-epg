@@ -10,7 +10,7 @@ CHANNEL_ID = "TVB"
 CHANNEL_NAME = "TVB"
 FEED_ID = "e10f2a7f-ecf7-4c17-be6e-3fc59ef5da4e"
 URL_TEMPLATE = f"https://tvbsvodassets.tv2zcdn2.com/epgv2/{FEED_ID}_{{date}}.json"
-TZ = ZoneInfo("America/Denver")
+TZ = timezone(timedelta(hours=-7))
 DAYS_AHEAD = 7
 REQUEST_DELAY_SEC = 1.0
 OUTPUT_FILE = "tvbj1_epg.xml"
