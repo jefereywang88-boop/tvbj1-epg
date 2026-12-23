@@ -1153,9 +1153,13 @@
     <title lang="zh">2026財經大事回顧</title>
     <desc lang="en">Financial Review 2026</desc>
   </programme>
-  <programme start="20261227183000 -0700" stop="20261227193000 -0700" channel="TVB">
-    <title lang="zh">節目待定</title>
-    <desc lang="en">TBA</desc>
+  <programme start="20261227183000 -0700" stop="20261227190000 -0700" channel="TVB">
+    <title lang="zh">「恒」動全城 - 全民皆「乒」</title>
+    <desc lang="en">Game On! Let's Rally Together</desc>
+  </programme>
+  <programme start="20261227190000 -0700" stop="20261227193000 -0700" channel="TVB">
+    <title lang="zh">守護香港：禁毒60年</title>
+    <desc lang="en">60th Anniversary of Action Committee Against Narcotics</desc>
   </programme>
   <programme start="20261227193000 -0700" stop="20261227200000 -0700" channel="TVB">
     <title lang="zh">醫啲阿媽都唔知</title>
@@ -1230,8 +1234,8 @@
     <desc lang="en">Hong Kong, World News</desc>
   </programme>
   <programme start="20261228070000 -0700" stop="20261228073000 -0700" channel="TVB">
-    <title lang="zh">東張西望</title>
-    <desc lang="en">Scoop</desc>
+    <title lang="zh">攜手並進75載</title>
+    <desc lang="en">Advancing Together for 75 Years</desc>
   </programme>
   <programme start="20261228073000 -0700" stop="20261228080000 -0700" channel="TVB">
     <title lang="zh">愛．回家之三代同糖</title>
