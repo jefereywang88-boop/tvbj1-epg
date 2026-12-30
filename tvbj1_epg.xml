@@ -3,172 +3,6 @@
   <channel id="TVB">
     <display-name>TVB</display-name>
   </channel>
-  <programme start="20261226170000 -0700" stop="20261226173000 -0700" channel="TVB">
-    <title lang="zh">香港, 國際晚間新聞</title>
-    <desc lang="en">Hong Kong, World News Roundup</desc>
-  </programme>
-  <programme start="20261226173000 -0700" stop="20261226174500 -0700" channel="TVB">
-    <title lang="zh">健康Tick Talk</title>
-    <desc lang="en">Health Tick Talk</desc>
-  </programme>
-  <programme start="20261226174500 -0700" stop="20261226180000 -0700" channel="TVB">
-    <title lang="zh">娛樂新聞報道</title>
-    <desc lang="en">Entertainment News</desc>
-  </programme>
-  <programme start="20261226180000 -0700" stop="20261226183000 -0700" channel="TVB">
-    <title lang="zh">2026國際大事回顧</title>
-    <desc lang="en">World Review 2026</desc>
-  </programme>
-  <programme start="20261226183000 -0700" stop="20261226190000 -0700" channel="TVB">
-    <title lang="zh">女神配對計劃2最後晚餐</title>
-    <desc lang="en">A Date with Goddess (Sr.2) - Behind the Romance</desc>
-  </programme>
-  <programme start="20261226190000 -0700" stop="20261226193000 -0700" channel="TVB">
-    <title lang="zh">香港系列之細間始終你好</title>
-    <desc lang="en">Hong Kong: Never Too Small</desc>
-  </programme>
-  <programme start="20261226193000 -0700" stop="20261226200000 -0700" channel="TVB">
-    <title lang="zh">冲遊泰國</title>
-    <desc lang="en">Thai Rogered (Sr.11)</desc>
-  </programme>
-  <programme start="20261226200000 -0700" stop="20261226204500 -0700" channel="TVB">
-    <title lang="zh">一周星星</title>
-    <desc lang="en">Star Weekly</desc>
-  </programme>
-  <programme start="20261226204500 -0700" stop="20261226213000 -0700" channel="TVB">
-    <title lang="en">J Music</title>
-  </programme>
-  <programme start="20261226213000 -0700" stop="20261226220000 -0700" channel="TVB">
-    <title lang="zh">娛樂新聞報道</title>
-    <desc lang="en">Entertainment News</desc>
-  </programme>
-  <programme start="20261226220000 -0700" stop="20261226223000 -0700" channel="TVB">
-    <title lang="zh">香港, 國際晚間新聞</title>
-    <desc lang="en">Hong Kong, World News Roundup</desc>
-  </programme>
-  <programme start="20261226223000 -0700" stop="20261226230000 -0700" channel="TVB">
-    <title lang="zh">周六聊Teen谷</title>
-    <desc lang="en">ChatSAT</desc>
-  </programme>
-  <programme start="20261226230000 -0700" stop="20261226233000 -0700" channel="TVB">
-    <title lang="zh">沙特阿拉伯潮什麼</title>
-    <desc lang="en">Hipster Tour - Saudi Arabia</desc>
-  </programme>
-  <programme start="20261226233000 -0700" stop="20261227000000 -0700" channel="TVB">
-    <title lang="zh">娛樂新聞報道</title>
-    <desc lang="en">Entertainment News</desc>
-  </programme>
-  <programme start="20261227000000 -0700" stop="20261227003000 -0700" channel="TVB">
-    <title lang="zh">東張西望</title>
-    <desc lang="en">Scoop</desc>
-  </programme>
-  <programme start="20261227003000 -0700" stop="20261227010000 -0700" channel="TVB">
-    <title lang="zh">新聞掏寶</title>
-    <desc lang="en">News Treasury</desc>
-  </programme>
-  <programme start="20261227010000 -0700" stop="20261227012500 -0700" channel="TVB">
-    <title lang="zh">最強生命線</title>
-    <desc lang="en">Vital Lifeline</desc>
-  </programme>
-  <programme start="20261227012500 -0700" stop="20261227015000 -0700" channel="TVB">
-    <title lang="zh">香港 國際午間新聞</title>
-    <desc lang="en">Hong Kong World Noon News</desc>
-  </programme>
-  <programme start="20261227015000 -0700" stop="20261227021500 -0700" channel="TVB">
-    <title lang="zh">2026國際大事回顧</title>
-    <desc lang="en">World Review 2026</desc>
-  </programme>
-  <programme start="20261227021500 -0700" stop="20261227024000 -0700" channel="TVB">
-    <title lang="zh">美食新聞報道</title>
-    <desc lang="en">Gourmet Express</desc>
-  </programme>
-  <programme start="20261227024000 -0700" stop="20261227030500 -0700" channel="TVB">
-    <title lang="zh">地球大神秘</title>
-    <desc lang="en">Shock Mystery (Sr.3)</desc>
-  </programme>
-  <programme start="20261227030500 -0700" stop="20261227033000 -0700" channel="TVB">
-    <title lang="zh">香港 國際午間新聞</title>
-    <desc lang="en">Hong Kong World Noon News</desc>
-  </programme>
-  <programme start="20261227033000 -0700" stop="20261227040000 -0700" channel="TVB">
-    <title lang="zh">家常便飯爭霸戰</title>
-    <desc lang="en">Clash Of Home Chefs</desc>
-  </programme>
-  <programme start="20261227040000 -0700" stop="20261227043000 -0700" channel="TVB">
-    <title lang="zh">娛樂新聞報道</title>
-    <desc lang="en">Entertainment News</desc>
-  </programme>
-  <programme start="20261227043000 -0700" stop="20261227070000 -0700" channel="TVB">
-    <title lang="zh">香港, 國際新聞</title>
-    <desc lang="en">Hong Kong, World News</desc>
-  </programme>
-  <programme start="20261227070000 -0700" stop="20261227073000 -0700" channel="TVB">
-    <title lang="zh">東張西望</title>
-    <desc lang="en">Scoop</desc>
-  </programme>
-  <programme start="20261227073000 -0700" stop="20261227080000 -0700" channel="TVB">
-    <title lang="zh">2026國際大事回顧</title>
-    <desc lang="en">World Review 2026</desc>
-  </programme>
-  <programme start="20261227080000 -0700" stop="20261227083000 -0700" channel="TVB">
-    <title lang="zh">咁你都唔識</title>
-    <desc lang="en">Common Sense Is Not Common</desc>
-  </programme>
-  <programme start="20261227083000 -0700" stop="20261227090000 -0700" channel="TVB">
-    <title lang="zh">美食新聞報道</title>
-    <desc lang="en">Gourmet Express</desc>
-  </programme>
-  <programme start="20261227090000 -0700" stop="20261227093000 -0700" channel="TVB">
-    <title lang="zh">隔山買假期</title>
-    <desc lang="en">Merry-go-ground</desc>
-  </programme>
-  <programme start="20261227093000 -0700" stop="20261227100000 -0700" channel="TVB">
-    <title lang="zh">娛樂新聞報道</title>
-    <desc lang="en">Entertainment News</desc>
-  </programme>
-  <programme start="20261227100000 -0700" stop="20261227103000 -0700" channel="TVB">
-    <title lang="zh">香港, 國際新聞</title>
-    <desc lang="en">Hong Kong, World News</desc>
-  </programme>
-  <programme start="20261227103000 -0700" stop="20261227110000 -0700" channel="TVB">
-    <title lang="zh">醫啲阿媽都唔知</title>
-    <desc lang="en">Mother Knows Best, Doctor Know The Facts</desc>
-  </programme>
-  <programme start="20261227110000 -0700" stop="20261227113000 -0700" channel="TVB">
-    <title lang="zh">2026財經大事回顧</title>
-    <desc lang="en">Financial Review 2026</desc>
-  </programme>
-  <programme start="20261227113000 -0700" stop="20261227120000 -0700" channel="TVB">
-    <title lang="zh">講清講楚</title>
-    <desc lang="en">On The Record</desc>
-  </programme>
-  <programme start="20261227120000 -0700" stop="20261227130000 -0700" channel="TVB">
-    <title lang="zh">愛美麗狂想曲</title>
-    <desc lang="en">Beauty And The Boss</desc>
-  </programme>
-  <programme start="20261227130000 -0700" stop="20261227133000 -0700" channel="TVB">
-    <title lang="zh">恩雨之聲</title>
-    <desc lang="en">Showers Of Blessing</desc>
-  </programme>
-  <programme start="20261227133000 -0700" stop="20261227140000 -0700" channel="TVB">
-    <title lang="en">Hands Up</title>
-  </programme>
-  <programme start="20261227140000 -0700" stop="20261227150000 -0700" channel="TVB">
-    <title lang="zh">直播靈接觸</title>
-    <desc lang="en">You Are Not Alone</desc>
-  </programme>
-  <programme start="20261227150000 -0700" stop="20261227153000 -0700" channel="TVB">
-    <title lang="zh">美食新聞報道</title>
-    <desc lang="en">Gourmet Express</desc>
-  </programme>
-  <programme start="20261227153000 -0700" stop="20261227160000 -0700" channel="TVB">
-    <title lang="zh">醫啲阿媽都唔知</title>
-    <desc lang="en">Mother Knows Best, Doctor Know The Facts</desc>
-  </programme>
-  <programme start="20261227160000 -0700" stop="20261227170000 -0700" channel="TVB">
-    <title lang="zh">2026香港大事回顧</title>
-    <desc lang="en">Hong Kong Review 2026</desc>
-  </programme>
   <programme start="20261227170000 -0700" stop="20261227173000 -0700" channel="TVB">
     <title lang="zh">香港, 國際晚間新聞</title>
     <desc lang="en">Hong Kong, World News Roundup</desc>
@@ -181,9 +15,13 @@
     <title lang="zh">2026財經大事回顧</title>
     <desc lang="en">Financial Review 2026</desc>
   </programme>
-  <programme start="20261227183000 -0700" stop="20261227193000 -0700" channel="TVB">
-    <title lang="zh">星廚</title>
-    <desc lang="en">TBA</desc>
+  <programme start="20261227183000 -0700" stop="20261227190000 -0700" channel="TVB">
+    <title lang="zh">「恒」動全城 - 全民皆「乒」</title>
+    <desc lang="en">Game On! Let's Rally Together</desc>
+  </programme>
+  <programme start="20261227190000 -0700" stop="20261227193000 -0700" channel="TVB">
+    <title lang="zh">守護香港：禁毒60年</title>
+    <desc lang="en">60th Anniversary of Action Committee Against Narcotics</desc>
   </programme>
   <programme start="20261227193000 -0700" stop="20261227200000 -0700" channel="TVB">
     <title lang="zh">醫啲阿媽都唔知</title>
@@ -258,8 +96,8 @@
     <desc lang="en">Hong Kong, World News</desc>
   </programme>
   <programme start="20261228070000 -0700" stop="20261228073000 -0700" channel="TVB">
-    <title lang="zh">東張西望</title>
-    <desc lang="en">Scoop</desc>
+    <title lang="zh">攜手並進75載</title>
+    <desc lang="en">Advancing Together for 75 Years</desc>
   </programme>
   <programme start="20261228073000 -0700" stop="20261228080000 -0700" channel="TVB">
     <title lang="zh">愛．回家之三代同糖</title>
@@ -949,8 +787,8 @@
     <desc lang="en">Gourmet Express</desc>
   </programme>
   <programme start="20270102090000 -0700" stop="20270102093000 -0700" channel="TVB">
-    <title lang="zh">在家宴客50道菜</title>
-    <desc lang="en">50 Delicacies For Guests</desc>
+    <title lang="zh">地球大神秘</title>
+    <desc lang="en">Shock Mystery (Sr.3)</desc>
   </programme>
   <programme start="20270102093000 -0700" stop="20270102100000 -0700" channel="TVB">
     <title lang="zh">娛樂新聞報道</title>
@@ -988,8 +826,8 @@
     <desc lang="en">ChatSAT</desc>
   </programme>
   <programme start="20270102143000 -0700" stop="20270102150000 -0700" channel="TVB">
-    <title lang="zh">在家宴客50道菜</title>
-    <desc lang="en">50 Delicacies For Guests</desc>
+    <title lang="zh">地球大神秘</title>
+    <desc lang="en">Shock Mystery (Sr.3)</desc>
   </programme>
   <programme start="20270102150000 -0700" stop="20270102153000 -0700" channel="TVB">
     <title lang="zh">美食新聞報道</title>
@@ -1476,6 +1314,137 @@
     <desc lang="en">INFO / Extra + International News File</desc>
   </programme>
   <programme start="20270105160500 -0700" stop="20270105170000 -0700" channel="TVB">
+    <title lang="zh">翡翠劇場：輕·功</title>
+    <desc lang="en">Go With The Float</desc>
+  </programme>
+  <programme start="20270105170000 -0700" stop="20270105173000 -0700" channel="TVB">
+    <title lang="zh">東張西望</title>
+    <desc lang="en">Scoop</desc>
+  </programme>
+  <programme start="20270105173000 -0700" stop="20270105183000 -0700" channel="TVB">
+    <title lang="zh">夫妻的博弈</title>
+    <desc lang="en">Mrs. Revenge</desc>
+  </programme>
+  <programme start="20270105183000 -0700" stop="20270105190000 -0700" channel="TVB">
+    <title lang="zh">香港, 國際晚間新聞</title>
+    <desc lang="en">Hong Kong, World News Roundup</desc>
+  </programme>
+  <programme start="20270105190000 -0700" stop="20270105193000 -0700" channel="TVB">
+    <title lang="zh">愛．回家之三代同糖</title>
+    <desc lang="en">Like Mother, Like Daughter</desc>
+  </programme>
+  <programme start="20270105193000 -0700" stop="20270105200000 -0700" channel="TVB">
+    <title lang="zh">美加新聞</title>
+    <desc lang="en">US-Canada News</desc>
+  </programme>
+  <programme start="20270105200000 -0700" stop="20270105210000 -0700" channel="TVB">
+    <title lang="zh">黃金劇場 : 吳邪私家筆記</title>
+    <desc lang="en">Time Raiders</desc>
+  </programme>
+  <programme start="20270105210000 -0700" stop="20270105213000 -0700" channel="TVB">
+    <title lang="zh">跟風旅行團</title>
+    <desc lang="en">Follow Me To Seoul</desc>
+  </programme>
+  <programme start="20270105213000 -0700" stop="20270105220000 -0700" channel="TVB">
+    <title lang="zh">娛樂新聞報道</title>
+    <desc lang="en">Entertainment News</desc>
+  </programme>
+  <programme start="20270105220000 -0700" stop="20270105222500 -0700" channel="TVB">
+    <title lang="zh">香港, 國際晚間新聞</title>
+    <desc lang="en">Hong Kong, World News Roundup</desc>
+  </programme>
+  <programme start="20270105222500 -0700" stop="20270105225000 -0700" channel="TVB">
+    <title lang="zh">美加新聞</title>
+    <desc lang="en">US-Canada News</desc>
+  </programme>
+  <programme start="20270105225000 -0700" stop="20270105234000 -0700" channel="TVB">
+    <title lang="zh">精選劇場：尚食</title>
+    <desc lang="en">Royal Feast</desc>
+  </programme>
+  <programme start="20270105234000 -0700" stop="20270106002000 -0700" channel="TVB">
+    <title lang="zh">流行都市</title>
+    <desc lang="en">Big City Shop</desc>
+  </programme>
+  <programme start="20270106002000 -0700" stop="20270106003500 -0700" channel="TVB">
+    <title lang="zh">娛樂頭條 及 環球新聞檔案</title>
+    <desc lang="en">Extra + International News File</desc>
+  </programme>
+  <programme start="20270106003500 -0700" stop="20270106012500 -0700" channel="TVB">
+    <title lang="zh">夫妻的博弈</title>
+    <desc lang="en">Mrs. Revenge</desc>
+  </programme>
+  <programme start="20270106012500 -0700" stop="20270106015000 -0700" channel="TVB">
+    <title lang="zh">香港 國際午間新聞</title>
+    <desc lang="en">Hong Kong World Noon News</desc>
+  </programme>
+  <programme start="20270106015000 -0700" stop="20270106021500 -0700" channel="TVB">
+    <title lang="zh">愛．回家之三代同糖</title>
+    <desc lang="en">Like Mother, Like Daughter</desc>
+  </programme>
+  <programme start="20270106021500 -0700" stop="20270106030500 -0700" channel="TVB">
+    <title lang="zh">翡翠劇場：輕·功</title>
+    <desc lang="en">Go With The Float</desc>
+  </programme>
+  <programme start="20270106030500 -0700" stop="20270106032500 -0700" channel="TVB">
+    <title lang="zh">香港 國際午間新聞</title>
+    <desc lang="en">Hong Kong World Noon News</desc>
+  </programme>
+  <programme start="20270106032500 -0700" stop="20270106080500 -0700" channel="TVB">
+    <title lang="zh">賽馬直擊</title>
+    <desc lang="en">Horse Racing Day</desc>
+  </programme>
+  <programme start="20270106080500 -0700" stop="20270106083000 -0700" channel="TVB">
+    <title lang="zh">愛．回家之三代同糖</title>
+    <desc lang="en">Like Mother, Like Daughter</desc>
+  </programme>
+  <programme start="20270106083000 -0700" stop="20270106093000 -0700" channel="TVB">
+    <title lang="zh">夫妻的博弈</title>
+    <desc lang="en">Mrs. Revenge</desc>
+  </programme>
+  <programme start="20270106093000 -0700" stop="20270106100000 -0700" channel="TVB">
+    <title lang="zh">娛樂新聞報道</title>
+    <desc lang="en">Entertainment News</desc>
+  </programme>
+  <programme start="20270106100000 -0700" stop="20270106103000 -0700" channel="TVB">
+    <title lang="zh">香港, 國際新聞</title>
+    <desc lang="en">Hong Kong, World News</desc>
+  </programme>
+  <programme start="20270106103000 -0700" stop="20270106113000 -0700" channel="TVB">
+    <title lang="zh">精選劇場：尚食</title>
+    <desc lang="en">Royal Feast</desc>
+  </programme>
+  <programme start="20270106113000 -0700" stop="20270106121500 -0700" channel="TVB">
+    <title lang="zh">流行都市</title>
+    <desc lang="en">Big City Shop</desc>
+  </programme>
+  <programme start="20270106121500 -0700" stop="20270106124500 -0700" channel="TVB">
+    <title lang="en">Hands Up</title>
+  </programme>
+  <programme start="20270106124500 -0700" stop="20270106131500 -0700" channel="TVB">
+    <title lang="zh">娛樂新聞報道</title>
+    <desc lang="en">Entertainment News</desc>
+  </programme>
+  <programme start="20270106131500 -0700" stop="20270106141500 -0700" channel="TVB">
+    <title lang="zh">吳邪私家筆記</title>
+    <desc lang="en">Time Raiders</desc>
+  </programme>
+  <programme start="20270106141500 -0700" stop="20270106144500 -0700" channel="TVB">
+    <title lang="zh">新聞透視</title>
+    <desc lang="en">News Magazine</desc>
+  </programme>
+  <programme start="20270106144500 -0700" stop="20270106151500 -0700" channel="TVB">
+    <title lang="zh">今日有樓睇</title>
+    <desc lang="en">Property Today</desc>
+  </programme>
+  <programme start="20270106151500 -0700" stop="20270106154500 -0700" channel="TVB">
+    <title lang="zh">跟風旅行團</title>
+    <desc lang="en">Follow Me To Seoul</desc>
+  </programme>
+  <programme start="20270106154500 -0700" stop="20270106160500 -0700" channel="TVB">
+    <title lang="zh">INFO / 娛樂頭條 及 環球新聞檔案</title>
+    <desc lang="en">INFO / Extra + International News File</desc>
+  </programme>
+  <programme start="20270106160500 -0700" stop="20270106170000 -0700" channel="TVB">
     <title lang="zh">翡翠劇場：輕·功</title>
     <desc lang="en">Go With The Float</desc>
   </programme>
